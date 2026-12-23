@@ -1,0 +1,154 @@
+{
+  "recomp_0003.c": [
+    [
+      "    if (24u) _cf = (((eax) >> 23) & 1u); /* 0x0005A05E: shr eax, 0x18 */\n    if (24u) { _flag_a = recomp_flags_pack((eax >> 24u), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; }\n    eax = eax >> 24u; /* 0x0005A05E: shr eax, 0x18 */\n    if (1) _cf = (((eax) >> 24) & 1u); /* 0x0005A061: shld eax, ebx, 8 */\n    if (1) { _flag_a = recomp_flags_pack(((1) ? (((eax) << (8u)) | ((uint32_t)(ebx) >> (32 - (8u)))) : (eax)), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; }\n    eax = ((1) ? (((eax) << (8u)) | ((uint32_t)(ebx) >> (32 - (8u)))) : (eax));\n",
+      "    { uint32_t _cnt = (uint32_t)MEM8(0x5A060u) & 31u; if (_cnt) _cf = (((eax) >> (_cnt - 1u)) & 1u); if (_cnt) { _flag_a = recomp_flags_pack((eax >> _cnt), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; } eax = eax >> _cnt; } /* 0x0005A05E: shr eax, 0x18 */\n    { uint32_t _cnt = (uint32_t)MEM8(0x5A064u) & 31u; if (_cnt) _cf = (((eax) >> (32u - _cnt)) & 1u); if (_cnt) { uint32_t _sh = ((eax) << _cnt) | ((uint32_t)(ebx) >> (32u - _cnt)); _flag_a = recomp_flags_pack(_sh, _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; eax = _sh; } } /* 0x0005A061: shld eax, ebx, 8 */\n"
+    ],
+    [
+      "    _mm[7] = mmx_psrld(_mm[7], 30); /* 0x0005A172: psrld mm7, 0x1e */\n    _mm[6] = mmx_psrld(_mm[6], 30); /* 0x0005A176: psrld mm6, 0x1e */\n    _mm[7] = mmx_pslld(_mm[7], 2); /* 0x0005A17A: pslld mm7, 2 */\n",
+      "    _mm[7] = mmx_psrld(_mm[7], MEM8(0x5A175u)); /* 0x0005A172: psrld mm7, 0x1e */\n    _mm[6] = mmx_psrld(_mm[6], MEM8(0x5A179u)); /* 0x0005A176: psrld mm6, 0x1e */\n    _mm[7] = mmx_pslld(_mm[7], MEM8(0x5A17Du)); /* 0x0005A17A: pslld mm7, 2 */\n"
+    ],
+    [
+      "    if (24u) _cf = (((esi) >> 23) & 1u); /* 0x0005A2E5: shr esi, 0x18 */\n    if (24u) { _flag_a = recomp_flags_pack((esi >> 24u), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; }\n    esi = esi >> 24u; /* 0x0005A2E5: shr esi, 0x18 */\n",
+      "    { uint32_t _cnt = (uint32_t)MEM8(0x5A2E7u) & 31u; if (_cnt) _cf = (((esi) >> (_cnt - 1u)) & 1u); if (_cnt) { _flag_a = recomp_flags_pack((esi >> _cnt), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; } esi = esi >> _cnt; } /* 0x0005A2E5: shr esi, 0x18 */\n"
+    ],
+    [
+      "    if (1) _cf = (((esi) >> 24) & 1u); /* 0x0005A2EB: shld esi, ebx, 8 */\n    if (1) { _flag_a = recomp_flags_pack(((1) ? (((esi) << (8u)) | ((uint32_t)(ebx) >> (32 - (8u)))) : (esi)), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; }\n    esi = ((1) ? (((esi) << (8u)) | ((uint32_t)(ebx) >> (32 - (8u)))) : (esi));\n",
+      "    { uint32_t _cnt = (uint32_t)MEM8(0x5A2EEu) & 31u; if (_cnt) _cf = (((esi) >> (32u - _cnt)) & 1u); if (_cnt) { uint32_t _sh = ((esi) << _cnt) | ((uint32_t)(ebx) >> (32u - _cnt)); _flag_a = recomp_flags_pack(_sh, _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; esi = _sh; } } /* 0x0005A2EB: shld esi, ebx, 8 */\n"
+    ],
+    [
+      "    _mm[7] = mmx_psrld(_mm[7], 30); /* 0x0005A3F2: psrld mm7, 0x1e */\n    _mm[6] = mmx_psrld(_mm[6], 30); /* 0x0005A3F6: psrld mm6, 0x1e */\n    _mm[7] = mmx_pslld(_mm[7], 2); /* 0x0005A3FA: pslld mm7, 2 */\n",
+      "    _mm[7] = mmx_psrld(_mm[7], MEM8(0x5A3F5u)); /* 0x0005A3F2: psrld mm7, 0x1e */\n    _mm[6] = mmx_psrld(_mm[6], MEM8(0x5A3F9u)); /* 0x0005A3F6: psrld mm6, 0x1e */\n    _mm[7] = mmx_pslld(_mm[7], MEM8(0x5A3FDu)); /* 0x0005A3FA: pslld mm7, 2 */\n"
+    ],
+    [
+      "    _mm[7] = mmx_psrld(_mm[7], 30); /* 0x0005A661: psrld mm7, 0x1e */\n",
+      "    _mm[7] = mmx_psrld(_mm[7], MEM8(0x5A664u)); /* 0x0005A661: psrld mm7, 0x1e */\n"
+    ],
+    [
+      "    _mm[6] = mmx_psrld(_mm[6], 30); /* 0x0005A668: psrld mm6, 0x1e */\n    _mm[7] = mmx_pslld(_mm[7], 2); /* 0x0005A66C: pslld mm7, 2 */\n",
+      "    _mm[6] = mmx_psrld(_mm[6], MEM8(0x5A66Bu)); /* 0x0005A668: psrld mm6, 0x1e */\n    _mm[7] = mmx_pslld(_mm[7], MEM8(0x5A66Fu)); /* 0x0005A66C: pslld mm7, 2 */\n"
+    ],
+    [
+      "    if (24u) _cf = (((esi) >> 23) & 1u); /* 0x0005A6F5: shr esi, 0x18 */\n    if (24u) { _flag_a = recomp_flags_pack((esi >> 24u), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; }\n    esi = esi >> 24u; /* 0x0005A6F5: shr esi, 0x18 */\n",
+      "    { uint32_t _cnt = (uint32_t)MEM8(0x5A6F7u) & 31u; if (_cnt) _cf = (((esi) >> (_cnt - 1u)) & 1u); if (_cnt) { _flag_a = recomp_flags_pack((esi >> _cnt), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; } esi = esi >> _cnt; } /* 0x0005A6F5: shr esi, 0x18 */\n"
+    ],
+    [
+      "    if (1) _cf = (((esi) >> 24) & 1u); /* 0x0005A6FB: shld esi, ebx, 8 */\n    if (1) { _flag_a = recomp_flags_pack(((1) ? (((esi) << (8u)) | ((uint32_t)(ebx) >> (32 - (8u)))) : (esi)), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; }\n    esi = ((1) ? (((esi) << (8u)) | ((uint32_t)(ebx) >> (32 - (8u)))) : (esi));\n",
+      "    { uint32_t _cnt = (uint32_t)MEM8(0x5A6FEu) & 31u; if (_cnt) _cf = (((esi) >> (32u - _cnt)) & 1u); if (_cnt) { uint32_t _sh = ((esi) << _cnt) | ((uint32_t)(ebx) >> (32u - _cnt)); _flag_a = recomp_flags_pack(_sh, _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; esi = _sh; } } /* 0x0005A6FB: shld esi, ebx, 8 */\n"
+    ],
+    [
+      "    _mm[7] = mmx_psrld(_mm[7], 30); /* 0x0006793E: psrld mm7, 0x1e */\n",
+      "    _mm[7] = mmx_psrld(_mm[7], MEM8(0x67941u)); /* 0x0006793E: psrld mm7, 0x1e */\n"
+    ],
+    [
+      "    _mm[7] = mmx_psrlq(_mm[7], 30); /* 0x00067945: psrlq mm7, 0x1e */\n",
+      "    _mm[7] = mmx_psrlq(_mm[7], MEM8(0x67948u)); /* 0x00067945: psrlq mm7, 0x1e */\n"
+    ],
+    [
+      "    if (2u) _cf = (((ebp) >> 30) & 1u); /* 0x000679E4: shl ebp, 2 */\n    if (2u) { _flag_a = recomp_flags_pack((ebp << 2u), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; }\n    ebp = ebp << 2u; /* 0x000679E4: shl ebp, 2 */\n",
+      "    { uint32_t _cnt = (uint32_t)MEM8(0x679E6u) & 31u; if (_cnt) _cf = (((ebp) >> (32u - _cnt)) & 1u); if (_cnt) { _flag_a = recomp_flags_pack((ebp << _cnt), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; } ebp = ebp << _cnt; } /* 0x000679E4: shl ebp, 2 */\n"
+    ],
+    [
+      "    _mm[7] = mmx_psrld(_mm[7], 30); /* 0x000679ED: psrld mm7, 0x1e */\n",
+      "    _mm[7] = mmx_psrld(_mm[7], MEM8(0x679F0u)); /* 0x000679ED: psrld mm7, 0x1e */\n"
+    ],
+    [
+      "    _mm[7] = mmx_psrlq(_mm[7], 30); /* 0x000679F4: psrlq mm7, 0x1e */\n",
+      "    _mm[7] = mmx_psrlq(_mm[7], MEM8(0x679F7u)); /* 0x000679F4: psrlq mm7, 0x1e */\n"
+    ],
+    [
+      "    _mm[7] = mmx_psrld(_mm[7], 30); /* 0x0006793E: psrld mm7, 0x1e */\n",
+      "    _mm[7] = mmx_psrld(_mm[7], MEM8(0x67941u)); /* 0x0006793E: psrld mm7, 0x1e */\n"
+    ],
+    [
+      "    _mm[7] = mmx_psrlq(_mm[7], 30); /* 0x00067945: psrlq mm7, 0x1e */\n",
+      "    _mm[7] = mmx_psrlq(_mm[7], MEM8(0x67948u)); /* 0x00067945: psrlq mm7, 0x1e */\n"
+    ],
+    [
+      "    if (2u) _cf = (((ebp) >> 30) & 1u); /* 0x000679E4: shl ebp, 2 */\n    if (2u) { _flag_a = recomp_flags_pack((ebp << 2u), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; }\n    ebp = ebp << 2u; /* 0x000679E4: shl ebp, 2 */\n",
+      "    { uint32_t _cnt = (uint32_t)MEM8(0x679E6u) & 31u; if (_cnt) _cf = (((ebp) >> (32u - _cnt)) & 1u); if (_cnt) { _flag_a = recomp_flags_pack((ebp << _cnt), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; } ebp = ebp << _cnt; } /* 0x000679E4: shl ebp, 2 */\n"
+    ],
+    [
+      "    _mm[7] = mmx_psrld(_mm[7], 30); /* 0x000679ED: psrld mm7, 0x1e */\n",
+      "    _mm[7] = mmx_psrld(_mm[7], MEM8(0x679F0u)); /* 0x000679ED: psrld mm7, 0x1e */\n"
+    ],
+    [
+      "    _mm[7] = mmx_psrlq(_mm[7], 30); /* 0x000679F4: psrlq mm7, 0x1e */\n",
+      "    _mm[7] = mmx_psrlq(_mm[7], MEM8(0x679F7u)); /* 0x000679F4: psrlq mm7, 0x1e */\n"
+    ],
+    [
+      "    _mm[7] = mmx_psrld(_mm[7], 30); /* 0x0006793E: psrld mm7, 0x1e */\n",
+      "    _mm[7] = mmx_psrld(_mm[7], MEM8(0x67941u)); /* 0x0006793E: psrld mm7, 0x1e */\n"
+    ],
+    [
+      "    _mm[7] = mmx_psrlq(_mm[7], 30); /* 0x00067945: psrlq mm7, 0x1e */\n",
+      "    _mm[7] = mmx_psrlq(_mm[7], MEM8(0x67948u)); /* 0x00067945: psrlq mm7, 0x1e */\n"
+    ],
+    [
+      "    if (2u) _cf = (((ebp) >> 30) & 1u); /* 0x000679E4: shl ebp, 2 */\n    if (2u) { _flag_a = recomp_flags_pack((ebp << 2u), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; }\n    ebp = ebp << 2u; /* 0x000679E4: shl ebp, 2 */\n",
+      "    { uint32_t _cnt = (uint32_t)MEM8(0x679E6u) & 31u; if (_cnt) _cf = (((ebp) >> (32u - _cnt)) & 1u); if (_cnt) { _flag_a = recomp_flags_pack((ebp << _cnt), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; } ebp = ebp << _cnt; } /* 0x000679E4: shl ebp, 2 */\n"
+    ],
+    [
+      "    _mm[7] = mmx_psrld(_mm[7], 30); /* 0x000679ED: psrld mm7, 0x1e */\n",
+      "    _mm[7] = mmx_psrld(_mm[7], MEM8(0x679F0u)); /* 0x000679ED: psrld mm7, 0x1e */\n"
+    ],
+    [
+      "    _mm[7] = mmx_psrlq(_mm[7], 30); /* 0x000679F4: psrlq mm7, 0x1e */\n",
+      "    _mm[7] = mmx_psrlq(_mm[7], MEM8(0x679F7u)); /* 0x000679F4: psrlq mm7, 0x1e */\n"
+    ],
+    [
+      "    _mm[7] = mmx_psrld(_mm[7], 30); /* 0x0006793E: psrld mm7, 0x1e */\n",
+      "    _mm[7] = mmx_psrld(_mm[7], MEM8(0x67941u)); /* 0x0006793E: psrld mm7, 0x1e */\n"
+    ],
+    [
+      "    _mm[7] = mmx_psrlq(_mm[7], 30); /* 0x00067945: psrlq mm7, 0x1e */\n",
+      "    _mm[7] = mmx_psrlq(_mm[7], MEM8(0x67948u)); /* 0x00067945: psrlq mm7, 0x1e */\n"
+    ],
+    [
+      "    if (2u) _cf = (((ebp) >> 30) & 1u); /* 0x000679E4: shl ebp, 2 */\n    if (2u) { _flag_a = recomp_flags_pack((ebp << 2u), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; }\n    ebp = ebp << 2u; /* 0x000679E4: shl ebp, 2 */\n",
+      "    { uint32_t _cnt = (uint32_t)MEM8(0x679E6u) & 31u; if (_cnt) _cf = (((ebp) >> (32u - _cnt)) & 1u); if (_cnt) { _flag_a = recomp_flags_pack((ebp << _cnt), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; } ebp = ebp << _cnt; } /* 0x000679E4: shl ebp, 2 */\n"
+    ],
+    [
+      "    _mm[7] = mmx_psrld(_mm[7], 30); /* 0x000679ED: psrld mm7, 0x1e */\n",
+      "    _mm[7] = mmx_psrld(_mm[7], MEM8(0x679F0u)); /* 0x000679ED: psrld mm7, 0x1e */\n"
+    ],
+    [
+      "    _mm[7] = mmx_psrlq(_mm[7], 30); /* 0x000679F4: psrlq mm7, 0x1e */\n",
+      "    _mm[7] = mmx_psrlq(_mm[7], MEM8(0x679F7u)); /* 0x000679F4: psrlq mm7, 0x1e */\n"
+    ],
+    [
+      "    _mm[7] = mmx_psrld(_mm[7], 30); /* 0x0006793E: psrld mm7, 0x1e */\n",
+      "    _mm[7] = mmx_psrld(_mm[7], MEM8(0x67941u)); /* 0x0006793E: psrld mm7, 0x1e */\n"
+    ],
+    [
+      "    _mm[7] = mmx_psrlq(_mm[7], 30); /* 0x00067945: psrlq mm7, 0x1e */\n",
+      "    _mm[7] = mmx_psrlq(_mm[7], MEM8(0x67948u)); /* 0x00067945: psrlq mm7, 0x1e */\n"
+    ],
+    [
+      "    if (2u) _cf = (((ebp) >> 30) & 1u); /* 0x000679E4: shl ebp, 2 */\n    if (2u) { _flag_a = recomp_flags_pack((ebp << 2u), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; }\n    ebp = ebp << 2u; /* 0x000679E4: shl ebp, 2 */\n",
+      "    { uint32_t _cnt = (uint32_t)MEM8(0x679E6u) & 31u; if (_cnt) _cf = (((ebp) >> (32u - _cnt)) & 1u); if (_cnt) { _flag_a = recomp_flags_pack((ebp << _cnt), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; } ebp = ebp << _cnt; } /* 0x000679E4: shl ebp, 2 */\n"
+    ],
+    [
+      "    _mm[7] = mmx_psrld(_mm[7], 30); /* 0x000679ED: psrld mm7, 0x1e */\n",
+      "    _mm[7] = mmx_psrld(_mm[7], MEM8(0x679F0u)); /* 0x000679ED: psrld mm7, 0x1e */\n"
+    ],
+    [
+      "    _mm[7] = mmx_psrlq(_mm[7], 30); /* 0x000679F4: psrlq mm7, 0x1e */\n",
+      "    _mm[7] = mmx_psrlq(_mm[7], MEM8(0x679F7u)); /* 0x000679F4: psrlq mm7, 0x1e */\n"
+    ],
+    [
+      "    _mm[7] = mmx_psrld(_mm[7], 30); /* 0x00067966: psrld mm7, 0x1e */\n",
+      "    _mm[7] = mmx_psrld(_mm[7], MEM8(0x67969u)); /* 0x00067966: psrld mm7, 0x1e */\n"
+    ],
+    [
+      "    _mm[7] = mmx_psrlq(_mm[7], 30); /* 0x0006796D: psrlq mm7, 0x1e */\n",
+      "    _mm[7] = mmx_psrlq(_mm[7], MEM8(0x67970u)); /* 0x0006796D: psrlq mm7, 0x1e */\n"
+    ]
+  ],
+  "recomp_0004.c": [
+    [
+      "    if (20u) _cf = (((ecx) >> 19) & 1u); /* 0x0006FB0F: shr ecx, 0x14 */\n    if (20u) { _flag_a = recomp_flags_pack((ecx >> 20u), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; }\n    ecx = ecx >> 20u; /* 0x0006FB0F: shr ecx, 0x14 */\n",
+      "    { uint32_t _cnt = (uint32_t)MEM8(0x6FB11u) & 31u; if (_cnt) _cf = (((ecx) >> (_cnt - 1u)) & 1u); if (_cnt) { _flag_a = recomp_flags_pack((ecx >> _cnt), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; } ecx = ecx >> _cnt; } /* 0x0006FB0F */\n"
+    ]
+  ]
+}

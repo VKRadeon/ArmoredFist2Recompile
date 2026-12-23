@@ -1,0 +1,26 @@
+{
+ "format": "FLAT",
+ "source": "C:\\AF2_Recompile\\Work\\AF2.EXE",
+ "image_base": 0,
+ "image_size": 1477356,
+ "entry": 4757,
+ "stack": 4288,
+ "decoded": true,
+ "objects": [
+  {
+   "index": 1,
+   "addr": 0,
+   "vsize": 1477356,
+   "flags": 0,
+   "base": 0,
+   "page_index": 0,
+   "npages": 0
+  }
+ ],
+ "fixups": [],
+ "trailer": {
+  "size": 0,
+  "file_offset": null,
+  "reloc_list": null
+ }
+}

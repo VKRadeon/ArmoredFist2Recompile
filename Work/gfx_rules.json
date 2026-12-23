@@ -1,0 +1,170 @@
+[
+  [
+    "    _mm[7] = mmx_psrld(_mm[7], 8); /* 0x0005A650: psrld mm7, 8 */\n",
+    "    _mm[7] = mmx_psrld(_mm[7], MEM8(0x5A653u)); /* 0x0005A650: psrld mm7, 8 */\n"
+  ],
+  [
+    "    _mm[6] = mmx_psrld(_mm[6], 8); /* 0x0005A657: psrld mm6, 8 */\n",
+    "    _mm[6] = mmx_psrld(_mm[6], MEM8(0x5A65Au)); /* 0x0005A657: psrld mm6, 8 */\n"
+  ],
+  [
+    "    if (22u) _cf = (((eax) >> 21) & 1u); /* 0x00066E3A: shr eax, 0x16 */\n    if (22u) { _flag_a = recomp_flags_pack((eax >> 22u), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; }\n    eax = eax >> 22u; /* 0x00066E3A: shr eax, 0x16 */\n",
+    "    { uint32_t _cnt = (uint32_t)MEM8(0x66E3Cu) & 31u; if (_cnt) _cf = (((eax) >> (_cnt - 1u)) & 1u); if (_cnt) { _flag_a = recomp_flags_pack((eax >> _cnt), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; } eax = eax >> _cnt; } /* 0x00066E3A */\n"
+  ],
+  [
+    "    if (1) _cf = (((eax) >> 22) & 1u); /* 0x00066E3F: shld eax, ebx, 0xa */\n    if (1) { _flag_a = recomp_flags_pack(((1) ? (((eax) << (10u)) | ((uint32_t)(ebx) >> (32 - (10u)))) : (eax)), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; }\n    eax = ((1) ? (((eax) << (10u)) | ((uint32_t)(ebx) >> (32 - (10u)))) : (eax));\n",
+    "    { uint32_t _cnt = (uint32_t)MEM8(0x66E42u) & 31u; if (_cnt) _cf = (((eax) >> (32u - _cnt)) & 1u); if (_cnt) { uint32_t _sh = ((eax) << _cnt) | ((uint32_t)(ebx) >> (32u - _cnt)); _flag_a = recomp_flags_pack(_sh, _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; eax = _sh; } } /* 0x00066E3F: shld */\n"
+  ],
+  [
+    "    if (22u) _cf = (((eax) >> 21) & 1u); /* 0x0006743E: shr eax, 0x16 */\n    if (22u) { _flag_a = recomp_flags_pack((eax >> 22u), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; }\n    eax = eax >> 22u; /* 0x0006743E: shr eax, 0x16 */\n",
+    "    { uint32_t _cnt = (uint32_t)MEM8(0x67440u) & 31u; if (_cnt) _cf = (((eax) >> (_cnt - 1u)) & 1u); if (_cnt) { _flag_a = recomp_flags_pack((eax >> _cnt), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; } eax = eax >> _cnt; } /* 0x0006743E */\n"
+  ],
+  [
+    "    if (1) _cf = (((eax) >> 22) & 1u); /* 0x00067447: shld eax, ebx, 0xa */\n    if (1) { _flag_a = recomp_flags_pack(((1) ? (((eax) << (10u)) | ((uint32_t)(ebx) >> (32 - (10u)))) : (eax)), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; }\n    eax = ((1) ? (((eax) << (10u)) | ((uint32_t)(ebx) >> (32 - (10u)))) : (eax));\n",
+    "    { uint32_t _cnt = (uint32_t)MEM8(0x6744Au) & 31u; if (_cnt) _cf = (((eax) >> (32u - _cnt)) & 1u); if (_cnt) { uint32_t _sh = ((eax) << _cnt) | ((uint32_t)(ebx) >> (32u - _cnt)); _flag_a = recomp_flags_pack(_sh, _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; eax = _sh; } } /* 0x00067447: shld */\n"
+  ],
+  [
+    "    if (2u) _cf = (((ebp) >> 1) & 1u); /* 0x00067A19: sar ebp, 2 */\n    if (2u) { _flag_a = recomp_flags_pack(((uint32_t)((int32_t)ebp >> 2u)), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; }\n    ebp = (uint32_t)((int32_t)ebp >> 2u);\n",
+    "    { uint32_t _cnt = (uint32_t)MEM8(0x67A1Bu) & 31u; if (_cnt) _cf = (((ebp) >> (_cnt - 1u)) & 1u); if (_cnt) { _flag_a = recomp_flags_pack(((uint32_t)((int32_t)ebp >> _cnt)), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; } ebp = (uint32_t)((int32_t)ebp >> _cnt); } /* 0x00067A19: sar ebp, 2 */\n"
+  ],
+  [
+    "    if (2u) _cf = (((ebp) >> 1) & 1u); /* 0x00067A23: sar ebp, 2 */\n    if (2u) { _flag_a = recomp_flags_pack(((uint32_t)((int32_t)ebp >> 2u)), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; }\n    ebp = (uint32_t)((int32_t)ebp >> 2u);\n",
+    "    { uint32_t _cnt = (uint32_t)MEM8(0x67A25u) & 31u; if (_cnt) _cf = (((ebp) >> (_cnt - 1u)) & 1u); if (_cnt) { _flag_a = recomp_flags_pack(((uint32_t)((int32_t)ebp >> _cnt)), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; } ebp = (uint32_t)((int32_t)ebp >> _cnt); } /* 0x00067A23: sar ebp, 2 */\n"
+  ],
+  [
+    "    _flag_a = (uint32_t)(LO8(eax)) << 24; _flag_b = (uint32_t)(0xFu) << 24;\n",
+    "    _flag_a = (uint32_t)(LO8(eax)) << 24; _flag_b = (uint32_t)(MEM8(0x67A4Bu)) << 24;\n"
+  ],
+  [
+    "    if (22u) _cf = (((eax) >> 21) & 1u); /* 0x000680B7: shr eax, 0x16 */\n    if (22u) { _flag_a = recomp_flags_pack((eax >> 22u), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; }\n    eax = eax >> 22u; /* 0x000680B7: shr eax, 0x16 */\n",
+    "    { uint32_t _cnt = (uint32_t)MEM8(0x680B9u) & 31u; if (_cnt) _cf = (((eax) >> (_cnt - 1u)) & 1u); if (_cnt) { _flag_a = recomp_flags_pack((eax >> _cnt), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; } eax = eax >> _cnt; } /* 0x000680B7 */\n"
+  ],
+  [
+    "    if (1) _cf = (((eax) >> 22) & 1u); /* 0x000680BA: shld eax, ebx, 0xa */\n    if (1) { _flag_a = recomp_flags_pack(((1) ? (((eax) << (10u)) | ((uint32_t)(ebx) >> (32 - (10u)))) : (eax)), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; }\n    eax = ((1) ? (((eax) << (10u)) | ((uint32_t)(ebx) >> (32 - (10u)))) : (eax));\n",
+    "    { uint32_t _cnt = (uint32_t)MEM8(0x680BDu) & 31u; if (_cnt) _cf = (((eax) >> (32u - _cnt)) & 1u); if (_cnt) { uint32_t _sh = ((eax) << _cnt) | ((uint32_t)(ebx) >> (32u - _cnt)); _flag_a = recomp_flags_pack(_sh, _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; eax = _sh; } } /* 0x000680BA: shld */\n"
+  ],
+  [
+    "    if (4u) _cf = (((ebp) >> 28) & 1u); /* 0x00068152: shl ebp, 4 */\n    if (4u) { _flag_a = recomp_flags_pack((ebp << 4u), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; }\n    ebp = ebp << 4u; /* 0x00068152: shl ebp, 4 */\n",
+    "    { uint32_t _cnt = (uint32_t)MEM8(0x68154u) & 31u; if (_cnt) _cf = (((ebp) >> (32u - _cnt)) & 1u); if (_cnt) { _flag_a = recomp_flags_pack((ebp << _cnt), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; } ebp = ebp << _cnt; } /* 0x00068152: shl ebp */\n"
+  ],
+  [
+    "    if (22u) _cf = (((eax) >> 21) & 1u); /* 0x00068165: shr eax, 0x16 */\n    if (22u) { _flag_a = recomp_flags_pack((eax >> 22u), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; }\n    eax = eax >> 22u; /* 0x00068165: shr eax, 0x16 */\n",
+    "    { uint32_t _cnt = (uint32_t)MEM8(0x68167u) & 31u; if (_cnt) _cf = (((eax) >> (_cnt - 1u)) & 1u); if (_cnt) { _flag_a = recomp_flags_pack((eax >> _cnt), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; } eax = eax >> _cnt; } /* 0x00068165 */\n"
+  ],
+  [
+    "    if (1) _cf = (((eax) >> 22) & 1u); /* 0x00068168: shld eax, ebx, 0xa */\n    if (1) { _flag_a = recomp_flags_pack(((1) ? (((eax) << (10u)) | ((uint32_t)(ebx) >> (32 - (10u)))) : (eax)), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; }\n    eax = ((1) ? (((eax) << (10u)) | ((uint32_t)(ebx) >> (32 - (10u)))) : (eax));\n",
+    "    { uint32_t _cnt = (uint32_t)MEM8(0x6816Bu) & 31u; if (_cnt) _cf = (((eax) >> (32u - _cnt)) & 1u); if (_cnt) { uint32_t _sh = ((eax) << _cnt) | ((uint32_t)(ebx) >> (32u - _cnt)); _flag_a = recomp_flags_pack(_sh, _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; eax = _sh; } } /* 0x00068168: shld */\n"
+  ],
+  [
+    "    if (4u) _cf = (((ebp) >> 3) & 1u); /* 0x00068185: sar ebp, 4 */\n    if (4u) { _flag_a = recomp_flags_pack(((uint32_t)((int32_t)ebp >> 4u)), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; }\n    ebp = (uint32_t)((int32_t)ebp >> 4u);\n",
+    "    { uint32_t _cnt = (uint32_t)MEM8(0x68187u) & 31u; if (_cnt) _cf = (((ebp) >> (_cnt - 1u)) & 1u); if (_cnt) { _flag_a = recomp_flags_pack(((uint32_t)((int32_t)ebp >> _cnt)), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; } ebp = (uint32_t)((int32_t)ebp >> _cnt); } /* 0x00068185: sar ebp */\n"
+  ],
+  [
+    "    if (4u) _cf = (((ebp) >> 3) & 1u); /* 0x00068198: sar ebp, 4 */\n    if (4u) { _flag_a = recomp_flags_pack(((uint32_t)((int32_t)ebp >> 4u)), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; }\n    ebp = (uint32_t)((int32_t)ebp >> 4u);\n",
+    "    { uint32_t _cnt = (uint32_t)MEM8(0x6819Au) & 31u; if (_cnt) _cf = (((ebp) >> (_cnt - 1u)) & 1u); if (_cnt) { _flag_a = recomp_flags_pack(((uint32_t)((int32_t)ebp >> _cnt)), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; } ebp = (uint32_t)((int32_t)ebp >> _cnt); } /* 0x00068198: sar ebp */\n"
+  ],
+  [
+    "/* cmp LO8(eax), 0xFu */ /* 0x000681C7: cmp al, 0xf */\n    _flag_a = (uint32_t)(LO8(eax)) << 24; _flag_b = (uint32_t)(0xFu) << 24;\n",
+    "/* cmp LO8(eax), 0xFu */ /* 0x000681C7: cmp al, 0xf */\n    _flag_a = (uint32_t)(LO8(eax)) << 24; _flag_b = (uint32_t)(MEM8(0x681C9u)) << 24;\n"
+  ],
+  [
+    "    if (22u) _cf = (((eax) >> 21) & 1u); /* 0x000685BC: shr eax, 0x16 */\n    if (22u) { _flag_a = recomp_flags_pack((eax >> 22u), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; }\n    eax = eax >> 22u; /* 0x000685BC: shr eax, 0x16 */\n",
+    "    { uint32_t _cnt = (uint32_t)MEM8(0x685BEu) & 31u; if (_cnt) _cf = (((eax) >> (_cnt - 1u)) & 1u); if (_cnt) { _flag_a = recomp_flags_pack((eax >> _cnt), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; } eax = eax >> _cnt; } /* 0x000685BC */\n"
+  ],
+  [
+    "    if (1) _cf = (((eax) >> 22) & 1u); /* 0x000685BF: shld eax, ebx, 0xa */\n    if (1) { _flag_a = recomp_flags_pack(((1) ? (((eax) << (10u)) | ((uint32_t)(ebx) >> (32 - (10u)))) : (eax)), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; }\n    eax = ((1) ? (((eax) << (10u)) | ((uint32_t)(ebx) >> (32 - (10u)))) : (eax));\n",
+    "    { uint32_t _cnt = (uint32_t)MEM8(0x685C2u) & 31u; if (_cnt) _cf = (((eax) >> (32u - _cnt)) & 1u); if (_cnt) { uint32_t _sh = ((eax) << _cnt) | ((uint32_t)(ebx) >> (32u - _cnt)); _flag_a = recomp_flags_pack(_sh, _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; eax = _sh; } } /* 0x000685BF: shld */\n"
+  ],
+  [
+    "    if (4u) _cf = (((ebp) >> 28) & 1u); /* 0x00068667: shl ebp, 4 */\n    if (4u) { _flag_a = recomp_flags_pack((ebp << 4u), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; }\n    ebp = ebp << 4u; /* 0x00068667: shl ebp, 4 */\n",
+    "    { uint32_t _cnt = (uint32_t)MEM8(0x68669u) & 31u; if (_cnt) _cf = (((ebp) >> (32u - _cnt)) & 1u); if (_cnt) { _flag_a = recomp_flags_pack((ebp << _cnt), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; } ebp = ebp << _cnt; } /* 0x00068667: shl ebp */\n"
+  ],
+  [
+    "    if (22u) _cf = (((eax) >> 21) & 1u); /* 0x0006867A: shr eax, 0x16 */\n    if (22u) { _flag_a = recomp_flags_pack((eax >> 22u), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; }\n    eax = eax >> 22u; /* 0x0006867A: shr eax, 0x16 */\n",
+    "    { uint32_t _cnt = (uint32_t)MEM8(0x6867Cu) & 31u; if (_cnt) _cf = (((eax) >> (_cnt - 1u)) & 1u); if (_cnt) { _flag_a = recomp_flags_pack((eax >> _cnt), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; } eax = eax >> _cnt; } /* 0x0006867A */\n"
+  ],
+  [
+    "    if (1) _cf = (((eax) >> 22) & 1u); /* 0x0006867D: shld eax, ebx, 0xa */\n    if (1) { _flag_a = recomp_flags_pack(((1) ? (((eax) << (10u)) | ((uint32_t)(ebx) >> (32 - (10u)))) : (eax)), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; }\n    eax = ((1) ? (((eax) << (10u)) | ((uint32_t)(ebx) >> (32 - (10u)))) : (eax));\n",
+    "    { uint32_t _cnt = (uint32_t)MEM8(0x68680u) & 31u; if (_cnt) _cf = (((eax) >> (32u - _cnt)) & 1u); if (_cnt) { uint32_t _sh = ((eax) << _cnt) | ((uint32_t)(ebx) >> (32u - _cnt)); _flag_a = recomp_flags_pack(_sh, _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; eax = _sh; } } /* 0x0006867D: shld */\n"
+  ],
+  [
+    "    if (4u) _cf = (((ebp) >> 3) & 1u); /* 0x0006869A: sar ebp, 4 */\n    if (4u) { _flag_a = recomp_flags_pack(((uint32_t)((int32_t)ebp >> 4u)), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; }\n    ebp = (uint32_t)((int32_t)ebp >> 4u);\n",
+    "    { uint32_t _cnt = (uint32_t)MEM8(0x6869Cu) & 31u; if (_cnt) _cf = (((ebp) >> (_cnt - 1u)) & 1u); if (_cnt) { _flag_a = recomp_flags_pack(((uint32_t)((int32_t)ebp >> _cnt)), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; } ebp = (uint32_t)((int32_t)ebp >> _cnt); } /* 0x0006869A: sar ebp */\n"
+  ],
+  [
+    "    if (4u) _cf = (((ebp) >> 3) & 1u); /* 0x000686AD: sar ebp, 4 */\n    if (4u) { _flag_a = recomp_flags_pack(((uint32_t)((int32_t)ebp >> 4u)), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; }\n    ebp = (uint32_t)((int32_t)ebp >> 4u);\n",
+    "    { uint32_t _cnt = (uint32_t)MEM8(0x686AFu) & 31u; if (_cnt) _cf = (((ebp) >> (_cnt - 1u)) & 1u); if (_cnt) { _flag_a = recomp_flags_pack(((uint32_t)((int32_t)ebp >> _cnt)), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; } ebp = (uint32_t)((int32_t)ebp >> _cnt); } /* 0x000686AD: sar ebp */\n"
+  ],
+  [
+    "/* cmp LO8(eax), 0xFu */ /* 0x000686D7: cmp al, 0xf */\n    _flag_a = (uint32_t)(LO8(eax)) << 24; _flag_b = (uint32_t)(0xFu) << 24;\n",
+    "/* cmp LO8(eax), 0xFu */ /* 0x000686D7: cmp al, 0xf */\n    _flag_a = (uint32_t)(LO8(eax)) << 24; _flag_b = (uint32_t)(MEM8(0x686D9u)) << 24;\n"
+  ],
+  [
+    "    if (22u) _cf = (((eax) >> 21) & 1u); /* 0x00068AC7: shr eax, 0x16 */\n    if (22u) { _flag_a = recomp_flags_pack((eax >> 22u), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; }\n    eax = eax >> 22u; /* 0x00068AC7: shr eax, 0x16 */\n",
+    "    { uint32_t _cnt = (uint32_t)MEM8(0x68AC9u) & 31u; if (_cnt) _cf = (((eax) >> (_cnt - 1u)) & 1u); if (_cnt) { _flag_a = recomp_flags_pack((eax >> _cnt), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; } eax = eax >> _cnt; } /* 0x00068AC7 */\n"
+  ],
+  [
+    "    if (1) _cf = (((eax) >> 22) & 1u); /* 0x00068ACA: shld eax, ebx, 0xa */\n    if (1) { _flag_a = recomp_flags_pack(((1) ? (((eax) << (10u)) | ((uint32_t)(ebx) >> (32 - (10u)))) : (eax)), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; }\n    eax = ((1) ? (((eax) << (10u)) | ((uint32_t)(ebx) >> (32 - (10u)))) : (eax));\n",
+    "    { uint32_t _cnt = (uint32_t)MEM8(0x68ACDu) & 31u; if (_cnt) _cf = (((eax) >> (32u - _cnt)) & 1u); if (_cnt) { uint32_t _sh = ((eax) << _cnt) | ((uint32_t)(ebx) >> (32u - _cnt)); _flag_a = recomp_flags_pack(_sh, _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; eax = _sh; } } /* 0x00068ACA: shld */\n"
+  ],
+  [
+    "    if (4u) _cf = (((ebp) >> 28) & 1u); /* 0x00068B92: shl ebp, 4 */\n    if (4u) { _flag_a = recomp_flags_pack((ebp << 4u), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; }\n    ebp = ebp << 4u; /* 0x00068B92: shl ebp, 4 */\n",
+    "    { uint32_t _cnt = (uint32_t)MEM8(0x68B94u) & 31u; if (_cnt) _cf = (((ebp) >> (32u - _cnt)) & 1u); if (_cnt) { _flag_a = recomp_flags_pack((ebp << _cnt), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; } ebp = ebp << _cnt; } /* 0x00068B92: shl ebp */\n"
+  ],
+  [
+    "    if (22u) _cf = (((eax) >> 21) & 1u); /* 0x00068BA5: shr eax, 0x16 */\n    if (22u) { _flag_a = recomp_flags_pack((eax >> 22u), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; }\n    eax = eax >> 22u; /* 0x00068BA5: shr eax, 0x16 */\n",
+    "    { uint32_t _cnt = (uint32_t)MEM8(0x68BA7u) & 31u; if (_cnt) _cf = (((eax) >> (_cnt - 1u)) & 1u); if (_cnt) { _flag_a = recomp_flags_pack((eax >> _cnt), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; } eax = eax >> _cnt; } /* 0x00068BA5 */\n"
+  ],
+  [
+    "    if (1) _cf = (((eax) >> 22) & 1u); /* 0x00068BA8: shld eax, ebx, 0xa */\n    if (1) { _flag_a = recomp_flags_pack(((1) ? (((eax) << (10u)) | ((uint32_t)(ebx) >> (32 - (10u)))) : (eax)), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; }\n    eax = ((1) ? (((eax) << (10u)) | ((uint32_t)(ebx) >> (32 - (10u)))) : (eax));\n",
+    "    { uint32_t _cnt = (uint32_t)MEM8(0x68BABu) & 31u; if (_cnt) _cf = (((eax) >> (32u - _cnt)) & 1u); if (_cnt) { uint32_t _sh = ((eax) << _cnt) | ((uint32_t)(ebx) >> (32u - _cnt)); _flag_a = recomp_flags_pack(_sh, _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; eax = _sh; } } /* 0x00068BA8: shld */\n"
+  ],
+  [
+    "    if (4u) _cf = (((ebp) >> 3) & 1u); /* 0x00068BC5: sar ebp, 4 */\n    if (4u) { _flag_a = recomp_flags_pack(((uint32_t)((int32_t)ebp >> 4u)), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; }\n    ebp = (uint32_t)((int32_t)ebp >> 4u);\n",
+    "    { uint32_t _cnt = (uint32_t)MEM8(0x68BC7u) & 31u; if (_cnt) _cf = (((ebp) >> (_cnt - 1u)) & 1u); if (_cnt) { _flag_a = recomp_flags_pack(((uint32_t)((int32_t)ebp >> _cnt)), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; } ebp = (uint32_t)((int32_t)ebp >> _cnt); } /* 0x00068BC5: sar ebp */\n"
+  ],
+  [
+    "    if (4u) _cf = (((ebp) >> 3) & 1u); /* 0x00068BD8: sar ebp, 4 */\n    if (4u) { _flag_a = recomp_flags_pack(((uint32_t)((int32_t)ebp >> 4u)), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; }\n    ebp = (uint32_t)((int32_t)ebp >> 4u);\n",
+    "    { uint32_t _cnt = (uint32_t)MEM8(0x68BDAu) & 31u; if (_cnt) _cf = (((ebp) >> (_cnt - 1u)) & 1u); if (_cnt) { _flag_a = recomp_flags_pack(((uint32_t)((int32_t)ebp >> _cnt)), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; } ebp = (uint32_t)((int32_t)ebp >> _cnt); } /* 0x00068BD8: sar ebp */\n"
+  ],
+  [
+    "/* cmp LO8(eax), 0xFu */ /* 0x00068C07: cmp al, 0xf */\n    _flag_a = (uint32_t)(LO8(eax)) << 24; _flag_b = (uint32_t)(0xFu) << 24;\n",
+    "/* cmp LO8(eax), 0xFu */ /* 0x00068C07: cmp al, 0xf */\n    _flag_a = (uint32_t)(LO8(eax)) << 24; _flag_b = (uint32_t)(MEM8(0x68C09u)) << 24;\n"
+  ],
+  [
+    "    if (22u) _cf = (((eax) >> 21) & 1u); /* 0x000680D5: shr eax, 0x16 */\n    if (22u) { _flag_a = recomp_flags_pack((eax >> 22u), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; }\n    eax = eax >> 22u; /* 0x000680D5: shr eax, 0x16 */\n",
+    "    { uint32_t _cnt = (uint32_t)MEM8(0x680D7u) & 31u; if (_cnt) _cf = (((eax) >> (_cnt - 1u)) & 1u); if (_cnt) { _flag_a = recomp_flags_pack((eax >> _cnt), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; } eax = eax >> _cnt; } /* 0x000680D5 */\n"
+  ],
+  [
+    "    if (1) _cf = (((eax) >> 22) & 1u); /* 0x000680D8: shld eax, ebx, 0xa */\n    if (1) { _flag_a = recomp_flags_pack(((1) ? (((eax) << (10u)) | ((uint32_t)(ebx) >> (32 - (10u)))) : (eax)), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; }\n    eax = ((1) ? (((eax) << (10u)) | ((uint32_t)(ebx) >> (32 - (10u)))) : (eax));\n",
+    "    { uint32_t _cnt = (uint32_t)MEM8(0x680DBu) & 31u; if (_cnt) _cf = (((eax) >> (32u - _cnt)) & 1u); if (_cnt) { uint32_t _sh = ((eax) << _cnt) | ((uint32_t)(ebx) >> (32u - _cnt)); _flag_a = recomp_flags_pack(_sh, _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; eax = _sh; } } /* 0x000680D8: shld */\n"
+  ],
+  [
+    "    if (22u) _cf = (((eax) >> 21) & 1u); /* 0x000685DA: shr eax, 0x16 */\n    if (22u) { _flag_a = recomp_flags_pack((eax >> 22u), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; }\n    eax = eax >> 22u; /* 0x000685DA: shr eax, 0x16 */\n",
+    "    { uint32_t _cnt = (uint32_t)MEM8(0x685DCu) & 31u; if (_cnt) _cf = (((eax) >> (_cnt - 1u)) & 1u); if (_cnt) { _flag_a = recomp_flags_pack((eax >> _cnt), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; } eax = eax >> _cnt; } /* 0x000685DA */\n"
+  ],
+  [
+    "    if (1) _cf = (((eax) >> 22) & 1u); /* 0x000685DD: shld eax, ebx, 0xa */\n    if (1) { _flag_a = recomp_flags_pack(((1) ? (((eax) << (10u)) | ((uint32_t)(ebx) >> (32 - (10u)))) : (eax)), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; }\n    eax = ((1) ? (((eax) << (10u)) | ((uint32_t)(ebx) >> (32 - (10u)))) : (eax));\n",
+    "    { uint32_t _cnt = (uint32_t)MEM8(0x685E0u) & 31u; if (_cnt) _cf = (((eax) >> (32u - _cnt)) & 1u); if (_cnt) { uint32_t _sh = ((eax) << _cnt) | ((uint32_t)(ebx) >> (32u - _cnt)); _flag_a = recomp_flags_pack(_sh, _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; eax = _sh; } } /* 0x000685DD: shld */\n"
+  ],
+  [
+    "    if (22u) _cf = (((eax) >> 21) & 1u); /* 0x00068AE5: shr eax, 0x16 */\n    if (22u) { _flag_a = recomp_flags_pack((eax >> 22u), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; }\n    eax = eax >> 22u; /* 0x00068AE5: shr eax, 0x16 */\n",
+    "    { uint32_t _cnt = (uint32_t)MEM8(0x68AE7u) & 31u; if (_cnt) _cf = (((eax) >> (_cnt - 1u)) & 1u); if (_cnt) { _flag_a = recomp_flags_pack((eax >> _cnt), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; } eax = eax >> _cnt; } /* 0x00068AE5 */\n"
+  ],
+  [
+    "    if (1) _cf = (((eax) >> 22) & 1u); /* 0x00068AE8: shld eax, ebx, 0xa */\n    if (1) { _flag_a = recomp_flags_pack(((1) ? (((eax) << (10u)) | ((uint32_t)(ebx) >> (32 - (10u)))) : (eax)), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; }\n    eax = ((1) ? (((eax) << (10u)) | ((uint32_t)(ebx) >> (32 - (10u)))) : (eax));\n",
+    "    { uint32_t _cnt = (uint32_t)MEM8(0x68AEBu) & 31u; if (_cnt) _cf = (((eax) >> (32u - _cnt)) & 1u); if (_cnt) { uint32_t _sh = ((eax) << _cnt) | ((uint32_t)(ebx) >> (32u - _cnt)); _flag_a = recomp_flags_pack(_sh, _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; eax = _sh; } } /* 0x00068AE8: shld */\n"
+  ],
+  [
+    "    if (24u) _cf = (((eax) >> 23) & 1u); /* 0x0006B624: shr eax, 0x18 */\n    if (24u) { _flag_a = recomp_flags_pack((eax >> 24u), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; }\n    eax = eax >> 24u; /* 0x0006B624: shr eax, 0x18 */\n    if (1) _cf = (((eax) >> 24) & 1u); /* 0x0006B627: shld eax, ebx, 8 */\n    if (1) { _flag_a = recomp_flags_pack(((1) ? (((eax) << (8u)) | ((uint32_t)(ebx) >> (32 - (8u)))) : (eax)), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; }\n    eax = ((1) ? (((eax) << (8u)) | ((uint32_t)(ebx) >> (32 - (8u)))) : (eax));\n",
+    "    { uint32_t _cnt = (uint32_t)MEM8(0x6B626u) & 31u; if (_cnt) _cf = (((eax) >> (_cnt - 1u)) & 1u); if (_cnt) { _flag_a = recomp_flags_pack((eax >> _cnt), _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; } eax = eax >> _cnt; } /* 0x0006B624 */\n    { uint32_t _cnt = (uint32_t)MEM8(0x6B62Au) & 31u; if (_cnt) _cf = (((eax) >> (32u - _cnt)) & 1u); if (_cnt) { uint32_t _sh = ((eax) << _cnt) | ((uint32_t)(ebx) >> (32u - _cnt)); _flag_a = recomp_flags_pack(_sh, _cf, 0, 0); _flag_b = 0; _flag_k = FK_EFLAGS; eax = _sh; } } /* 0x0006B627: shld */\n"
+  ],
+  [
+    "    _flag_a = (uint32_t)(ebx); _flag_b = (uint32_t)(0x7FFFFFFFu);\n    ebx = ebx & 0x7FFFFFFFu; /* 0x0006F0C5: and ebx, 0x7fffffff */\n    _cf = 0;\n    _flag_k = FK_TEST;\n    _flag_a = (uint32_t)(edx); _flag_b = (uint32_t)(0x7FFFFFFFu);\n    edx = edx & 0x7FFFFFFFu; /* 0x0006F0CB: and edx, 0x7fffffff */\n",
+    "    _flag_a = (uint32_t)(ebx); _flag_b = (uint32_t)(MEM32(0x6F0C7u));\n    ebx = ebx & MEM32(0x6F0C7u); /* 0x0006F0C5: and ebx, 0x7fffffff */\n    _cf = 0;\n    _flag_k = FK_TEST;\n    _flag_a = (uint32_t)(edx); _flag_b = (uint32_t)(MEM32(0x6F0CDu));\n    edx = edx & MEM32(0x6F0CDu); /* 0x0006F0CB: and edx, 0x7fffffff */\n"
+  ],
+  [
+    "    _flag_a = (uint32_t)(ebx); _flag_b = (uint32_t)(0x7FFFFFFFu);\n    ebx = ebx & 0x7FFFFFFFu; /* 0x0006F13C: and ebx, 0x7fffffff */\n    _cf = 0;\n    _flag_k = FK_TEST;\n    _flag_a = (uint32_t)(edx); _flag_b = (uint32_t)(0x7FFFFFFFu);\n    edx = edx & 0x7FFFFFFFu; /* 0x0006F142: and edx, 0x7fffffff */\n",
+    "    _flag_a = (uint32_t)(ebx); _flag_b = (uint32_t)(MEM32(0x6F13Eu));\n    ebx = ebx & MEM32(0x6F13Eu); /* 0x0006F13C: and ebx, 0x7fffffff */\n    _cf = 0;\n    _flag_k = FK_TEST;\n    _flag_a = (uint32_t)(edx); _flag_b = (uint32_t)(MEM32(0x6F144u));\n    edx = edx & MEM32(0x6F144u); /* 0x0006F142: and edx, 0x7fffffff */\n"
+  ]
+]

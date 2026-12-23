@@ -1,0 +1,21 @@
+{
+  "$schema": "https://recomp.fyi",
+  "game": "Armored Fist 2",
+  "system": "PC (DOS)",
+  "type": "recomp",
+  "original": {
+    "revision": "1.03"
+  },
+  "project": "Armored Fist 2 Recompiled",
+  "status": "in-progress",
+  "targets": ["Windows"],
+  "toolchain": "Pcrecomp",
+  "approach": "Static recompilation of 32-bit DOS CauseWay binary with OpenGL/GDI rendering and ymfm OPL3 audio",
+  "maintainers": [
+    {
+      "name": "VKRadeon",
+      "link": "https://github.com/VKRadeon/ArmoredFist2Recompile"
+    }
+  ],
+  "notes": "Playable v1.03 port. Next: native high-resolution OpenGL terrain and model renderer."
+}
